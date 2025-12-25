@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S. MK.V</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="scanline-overlay"></div>
+    <div class="hex-grid"></div>
+
+    <div class="ui-container">
+        <div class="hud-header">
+            <div class="hud-item left">SYS.STATUS: <span class="highlight-blue">OPTIMAL</span></div>
+            <div class="hud-item right">AI CORE: <span class="highlight-blue">ONLINE</span></div>
+        </div>
+
+        <div class="reactor-assembly">
+            <div class="reactor-ring outer-casing"></div>
+            <div class="reactor-ring rotor-1"></div>
+            <div class="reactor-ring rotor-2"></div>
+            <div class="reactor-ring rotor-3"></div>
+            <div class="core-mechanism">
+                <div class="plasma-emitter"></div>
+            </div>
+        </div>
+
+        <h2 id="main-status">STANDBY MODE</h2>
+        <p class="sub-instruction">[PRESS SPACEBAR TO ENGAGE VOICE PROTOCOL]</p>
+
+        <div class="holo-terminal">
+            <div id="chat-feed"></div>
+            <div class="terminal-glare"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
